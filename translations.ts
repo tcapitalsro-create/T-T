@@ -1,0 +1,166 @@
+import { Language, ModuleType } from './types';
+
+export const UI_TEXT = {
+  EN: {
+    nav: {
+      [ModuleType.NEWS]: 'T&T NEWS',
+      [ModuleType.ASSIST]: 'T&T ASSIST',
+      [ModuleType.LANGUAGE]: 'T&T LANGUAGES',
+      [ModuleType.WORK]: 'T&T WORK',
+      [ModuleType.FINANCE]: 'T&T FINANCE',
+      [ModuleType.IT]: 'T&T IT',
+      [ModuleType.PKM]: 'T&T NOTES',
+    },
+    auth: {
+      login: 'Click to Login',
+      guest: 'Guest',
+      logout: 'Logout'
+    },
+    footer: {
+      desc: 'The bridge between Vietnam and Europe. Empowering the community through technology, information, and connection.',
+      contact: 'Contact Us',
+      newsletter: 'Newsletter',
+      rights: 'All rights reserved.',
+      join: 'Join'
+    },
+    language: {
+      heroTitle: 'Master the Language.',
+      heroSubtitle: 'Professional courses taught by Tiến Tiền tailored for the Vietnamese community in Slovakia.',
+      tabCourses: 'Courses',
+      tabTools: 'Free Tools',
+      bookNow: 'Book Class',
+      students: 'students',
+      duration: 'weeks',
+      level: 'Level',
+      dictionary: 'Dictionary',
+      flashcards: 'Flashcards',
+      searchPlaceholder: 'Search vocabulary...',
+      noWords: 'No words found.',
+    },
+    notes: {
+      myNotes: 'My Notes',
+      newNote: 'New Note',
+      search: 'Search notes...',
+      folders: 'Folders',
+      personal: 'Personal',
+      work: 'Work',
+      ideas: 'Ideas',
+      archive: 'Archive',
+      private: 'Private',
+      downloadPdf: 'Download PDF',
+      placeholderTitle: 'Untitled',
+      placeholderText: 'Type something...',
+      addBlock: 'Add block',
+      lastEdited: 'Last edited',
+      loginRequired: 'Please login to access your private notes.',
+    }
+  },
+  SK: {
+    nav: {
+      [ModuleType.NEWS]: 'T&T SPRÁVY',
+      [ModuleType.ASSIST]: 'T&T ASISTENCIA',
+      [ModuleType.LANGUAGE]: 'T&T JAZYK',
+      [ModuleType.WORK]: 'T&T PRÁCA',
+      [ModuleType.FINANCE]: 'T&T FINANCIE',
+      [ModuleType.IT]: 'T&T IT',
+      [ModuleType.PKM]: 'T&T POZNÁMKY',
+    },
+    auth: {
+      login: 'Prihlásiť sa',
+      guest: 'Hosť',
+      logout: 'Odhlásiť'
+    },
+    footer: {
+      desc: 'Most medzi Vietnamom a Európou. Posilňovanie komunity prostredníctvom technológií, informácií a prepojenia.',
+      contact: 'Kontakt',
+      newsletter: 'Odber noviniek',
+      rights: 'Všetky práva vyhradené.',
+      join: 'Odoberať'
+    },
+    language: {
+      heroTitle: 'Ovládnite Jazyk.',
+      heroSubtitle: 'Profesionálne kurzy vedené Tiến Tiền-om prispôsobené pre vietnamskú komunitu na Slovensku.',
+      tabCourses: 'Kurzy',
+      tabTools: 'Nástroje Zadarmo',
+      bookNow: 'Rezervovať',
+      students: 'študentov',
+      duration: 'týždňov',
+      level: 'Úroveň',
+      dictionary: 'Slovník',
+      flashcards: 'Kartičky',
+      searchPlaceholder: 'Hľadať slovíčka...',
+      noWords: 'Žiadne slová sa nenašli.',
+    },
+    notes: {
+      myNotes: 'Moje Poznámky',
+      newNote: 'Nová Poznámka',
+      search: 'Hľadať...',
+      folders: 'Priečinky',
+      personal: 'Osobné',
+      work: 'Práca',
+      ideas: 'Nápady',
+      archive: 'Archív',
+      private: 'Súkromné',
+      downloadPdf: 'Stiahnuť PDF',
+      placeholderTitle: 'Bez názvu',
+      placeholderText: 'Začnite písať...',
+      addBlock: 'Pridať blok',
+      lastEdited: 'Naposledy upravené',
+      loginRequired: 'Pre prístup k poznámkam sa prosím prihláste.',
+    }
+  },
+  VN: {
+    nav: {
+      [ModuleType.NEWS]: 'T&T TIN TỨC',
+      [ModuleType.ASSIST]: 'T&T HỖ TRỢ',
+      [ModuleType.LANGUAGE]: 'T&T NGÔN NGỮ',
+      [ModuleType.WORK]: 'T&T VIỆC LÀM',
+      [ModuleType.FINANCE]: 'T&T TÀI CHÍNH',
+      [ModuleType.IT]: 'T&T CNTT',
+      [ModuleType.PKM]: 'T&T GHI CHÚ',
+    },
+    auth: {
+      login: 'Đăng nhập',
+      guest: 'Khách',
+      logout: 'Đăng xuất'
+    },
+    footer: {
+      desc: 'Cầu nối giữa Việt Nam và Châu Âu. Trao quyền cho cộng đồng thông qua công nghệ, thông tin và kết nối.',
+      contact: 'Liên hệ',
+      newsletter: 'Bản tin',
+      rights: 'Đã đăng ký Bản quyền.',
+      join: 'Tham gia'
+    },
+    language: {
+      heroTitle: 'Chinh phục Ngôn ngữ.',
+      heroSubtitle: 'Các khóa học chuyên nghiệp do Tiến Tiền giảng dạy dành riêng cho cộng đồng người Việt tại Slovakia.',
+      tabCourses: 'Khóa học',
+      tabTools: 'Công cụ miễn phí',
+      bookNow: 'Đăng ký ngay',
+      students: 'học viên',
+      duration: 'tuần',
+      level: 'Trình độ',
+      dictionary: 'Từ điển',
+      flashcards: 'Thẻ học',
+      searchPlaceholder: 'Tìm từ vựng...',
+      noWords: 'Không tìm thấy từ nào.',
+    },
+    notes: {
+      myNotes: 'Ghi chú của tôi',
+      newNote: 'Ghi chú mới',
+      search: 'Tìm kiếm...',
+      folders: 'Thư mục',
+      personal: 'Cá nhân',
+      work: 'Công việc',
+      ideas: 'Ý tưởng',
+      archive: 'Lưu trữ',
+      private: 'Riêng tư',
+      downloadPdf: 'Tải PDF',
+      placeholderTitle: 'Không tiêu đề',
+      placeholderText: 'Nhập nội dung...',
+      addBlock: 'Thêm khối',
+      lastEdited: 'Chỉnh sửa lần cuối',
+      loginRequired: 'Vui lòng đăng nhập để truy cập ghi chú của bạn.',
+    }
+  }
+};
